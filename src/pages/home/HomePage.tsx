@@ -5,6 +5,7 @@ import DiagnosisCTA from '../../components/home/DiagnosisCTA';
 import DiagnosisFeature from '../../components/home/DiagnosisFeature';
 import PrognosisFeature from '../../components/home/PrognosisFeature';
 import TreatmentFeature from '../../components/home/TreatmentFeature';
+import ResearchersSection from '../../components/home/ResearchersSection';
 import Footer from '../../components/layout/Footer';
 
 function HomePage() {
@@ -24,6 +25,8 @@ function HomePage() {
           </div>
         </div>
       </section>
+
+      <ResearchersSection />
 
       <Footer />
     </div>
