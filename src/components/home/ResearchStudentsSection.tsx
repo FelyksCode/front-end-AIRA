@@ -97,12 +97,6 @@ export default function ResearchStudentsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         {/* Header */}
         <div className="text-center mb-12">
-          <span
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full
-              bg-cyan-50 text-cyan-700 text-xs font-semibold border border-cyan-200 mb-3"
-          >
-            AIRA · UMN
-          </span>
           <h2 className="text-3xl font-bold text-[#1E3A5F] mb-3">
             Research Students
           </h2>

@@ -16,6 +16,8 @@ function HomePage() {
       <SocietySection />
       <FeatureBox />
       <DiagnosisCTA />
+      <ResearchersSection />
+      <ResearchStudentsSection />
 
       <section className="bg-white border-b border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
@@ -26,9 +28,6 @@ function HomePage() {
           </div>
         </div>
       </section>
-
-      <ResearchersSection />
-      <ResearchStudentsSection />
 
       <Footer />
     </div>
