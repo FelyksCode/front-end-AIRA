@@ -10,24 +10,28 @@ export interface Researcher {
 
 const researchers: Researcher[] = [
   {
+    id: "david-agustriawan",
+    name: "David Agustriawan, S.Kom., M.Sc., Ph.D.",
+    image: "/researchers/david-agustriawan.jpg",
+    role: "Associate Professor",
+  },
+  {
     id: "marlinda-vasty-overbeek",
     name: "Marlinda Vasty Overbeek, S.Kom, M.Kom",
     image: "/researchers/marlinda-vasty-overbeek.jpg",
+    role: "Assistant Professor",
   },
   {
     id: "eunike-endariahna-surbakti",
     name: "Eunike Endariahna Surbakti, S.Kom., M.T.I.",
     image: "/researchers/eunike-endariahna-surbakti.jpg",
-  },
-  {
-    id: "david-agustriawan",
-    name: "David Agustriawan, S.Kom., M.Sc., Ph.D.",
-    image: "/researchers/david-agustriawan.jpg",
+    role: "Assistant Professor",
   },
   {
     id: "moeljono-widjaja",
     name: "Moeljono Widjaja, B.Sc., M.Sc., Ph.D.",
     image: "/researchers/moeljono-widjaja.jpg",
+    role: "Assistant Professor",
   },
 ];
 
